@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contributions - Muhamad Taufik Bin Yakcoob</title>
+    <style>
+        /* COMPLETE STYLING */
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Segoe UI',Arial,sans-serif;line-height:1.6;color:#333;background:#f8f9fa;}
+        :root{--primary:#1e3a8a;--secondary:#d97706;--dark:#0f172a;--white:#fff;}
+        
+        /* Navigation */
+        nav{background:#fff;box-shadow:0 2px 15px rgba(0,0,0,0.1);position:fixed;top:0;width:100%;z-index:100;}
+        .nav-container{max-width:1200px;margin:0 auto;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;}
+        .logo{font-size:1.8rem;font-weight:bold;color:var(--primary);}
+        .nav-links{display:flex;list-style:none;gap:2rem;}
+        .nav-links a{color:#333;text-decoration:none;font-weight:500;padding:0.5rem 1rem;border-radius:8px;transition:all 0.3s;}
+        .nav-links a:hover,.nav-links a.active{background:var(--primary);color:#fff;}
+        
+        .container{max-width:1200px;margin:0 auto;padding:0 2rem;}
+        .hero{background:linear-gradient(135deg,var(--primary),var(--dark));color:#fff;padding:140px 0 80px;text-align:center;}
+        .hero h1{font-size:clamp(2.5rem,5vw,4rem);margin-bottom:1rem;}
+        .hero p{font-size:1.3rem;margin-bottom:2rem;opacity:0.95;max-width:600px;margin:0 auto;}
+        .btn{display:inline-block;background:#fff;color:var(--primary);padding:14px 32px;text-decoration:none;border-radius:30px;font-weight:600;transition:all 0.3s;margin:10px;box-shadow:0 8px 25px rgba(0,0,0,0.15);}
+        .btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(0,0,0,0.25);}
+        
+        .section{padding:100px 0;}
+        .section h2{font-size:2.5rem;text-align:center;margin-bottom:3rem;color:var(--dark);}
+        
+        /* SCROLLABLE GALLERY */
+        .gallery {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding: 20px 0;
+            scroll-snap-type: x mandatory;
+            margin-bottom: 3rem;
+        }
+        .gallery img {
+            width: 380px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 20px;
+            flex-shrink: 0;
+            scroll-snap-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            transition: all 0.3s;
+            border: 4px solid var(--secondary);
+        }
+        .gallery img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.3);
+        }
+        .gallery::-webkit-scrollbar{height:8px;}
+        .gallery::-webkit-scrollbar-track{background:#f1f1f1;border-radius:10px;}
+        .gallery::-webkit-scrollbar-thumb{background:var(--secondary);border-radius:10px;}
+        
+        /* Contribution Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+            text-align: center;
+            border-top: 5px solid var(--secondary);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        .card i {
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .card h3 {
+            color: var(--dark);
+            margin-bottom: 1rem;
+            font-size: 1.6rem;
+        }
+        
+        .content-box{background:#fff;padding:3rem;border-radius:20px;box-shadow:0 15px 40px rgba(0,0,0,0.08);text-align:center;max-width:800px;margin:0 auto;}
+        footer{background:var(--dark);color:#fff;text-align:center;padding:3rem 0;}
+        
+        @media(max-width:768px){
+            .container{padding:0 1.5rem;}
+            .nav-links{display:none;}
+            .gallery img{width:300px;height:220px;}
+            .cards{grid-template-columns:1fr;}
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo"> Muhamad Taufik</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contribution.html" class="active">Contribution</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1>My Contributions to Perlis</h1>
+            <p>Transforming Kampung Wai through community leadership and recreational development</p>
+            <a href="#gallery" class="btn">View Gallery</a>
+            <a href="#achievements" class="btn">My Achievements</a>
+        </div>
+    </section>
+
+    <!-- Scrollable Gallery -->
+    <section class="section" id="gallery">
+        <div class="container">
+            <h2>My Contributions Gallery</h2>
+            <div class="gallery">
+                <img src="images/team1.jpg" 
+                      alt="Community event">
+                <img src="images/team2.jpg" 
+                      alt="images/team leadership">
+                <img src="images/team3.jpg" 
+                      alt="Recreational activities">
+                <img src="images/team4.jpg" alt="Kampung Wai development">
+                <img src="images/experiences.jpg" alt="Visitor safety">
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section" id="achievements">
+        <div class="container">
+            <h2> Key Contributions</h2>
+            <div class="cards">
+                <div class="card">
+                    <i class="fas fa-users"></i>
+                    <h3>Community Events</h3>
+                    <p>Organized 50+ recreational events for Kampung Wai residents, promoting unity and health.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Visitor Safety</h3>
+                    <p>Implemented safety protocols ensuring 100% incident-free recreational activities.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Club Management</h3>
+                    <p>Led association as Chairman, managing 200+ members and growing membership 30% yearly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Muhamad Taufik Bin Yakcoob | Serving Kampung Wai, Perlis</p>
+        </div>
+    </footer>
+</body>
+</html>

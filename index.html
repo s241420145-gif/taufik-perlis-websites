@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhamad Taufik Bin Yakcoob - Perlis Contributor</title>
+    <style>
+        /* ALL STYLING INSIDE - NO EXTERNAL CSS NEEDED! */
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{font-family:'Segoe UI',Arial,sans-serif;line-height:1.6;color:#333;background:#f8f9fa;}
+        
+        /* Colors */
+        :root{--primary:#1e3a8a;--secondary:#d97706;--dark:#0f172a;--white:#fff;}
+        
+        /* Navigation */
+        nav{background:#fff;box-shadow:0 2px 15px rgba(0,0,0,0.1);position:fixed;top:0;width:100%;z-index:100;}
+        .nav-container{max-width:1200px;margin:0 auto;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;}
+        .logo{font-size:1.8rem;font-weight:bold;color:var(--primary);}
+        .nav-links{display:flex;list-style:none;gap:2rem;}
+        .nav-links a{color:#333;text-decoration:none;font-weight:500;padding:0.5rem 1rem;border-radius:8px;transition:all 0.3s;}
+        .nav-links a:hover,.nav-links a.active{background:var(--primary);color:#fff;}
+        
+        /* Container */
+        .container{max-width:1200px;margin:0 auto;padding:0 2rem;}
+        
+        /* Hero */
+        .hero{background:linear-gradient(135deg,var(--primary),var(--dark));color:#fff;padding:140px 0 80px;text-align:center;}
+        .hero h1{font-size:clamp(2.5rem,5vw,4rem);margin-bottom:1rem;font-weight:700;}
+        .hero p{font-size:1.3rem;margin-bottom:2rem;opacity:0.95;max-width:600px;margin:0 auto;}
+        
+        /* Buttons */
+        .btn{display:inline-block;background:#fff;color:var(--primary);padding:14px 32px;text-decoration:none;border-radius:30px;font-weight:600;font-size:1.1rem;transition:all 0.3s;margin:0 10px;box-shadow:0 8px 25px rgba(0,0,0,0.15);}
+        .btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(0,0,0,0.25);}
+        
+        /* Section */
+        .section{padding:100px 0;}
+        .section h2{font-size:2.5rem;text-align:center;margin-bottom:3rem;color:var(--dark);}
+        
+        /* Photo */
+        .profile-img{width:280px;height:280px;border-radius:50%;object-fit:cover;border:6px solid var(--secondary);display:block;margin:0 auto 2.5rem;box-shadow:0 20px 40px rgba(0,0,0,0.15);}
+        .profile-img:hover{transform:scale(1.05);transition:all 0.3s;}
+        
+        /* Content Box */
+        .content-box{background:#fff;padding:3rem;border-radius:20px;box-shadow:0 15px 40px rgba(0,0,0,0.08);text-align:center;max-width:800px;margin:0 auto;}
+        .content-box h2{color:var(--primary);margin-bottom:1.5rem;font-size:2rem;}
+        .content-box p{font-size:1.15rem;color:#64748b;margin-bottom:1.2rem;}
+        .content-box strong{color:var(--dark);font-size:1.2rem;}
+        
+        /* Footer */
+        footer{background:var(--dark);color:#fff;text-align:center;padding:3rem 0;}
+        footer p{opacity:0.9;font-size:1.1rem;}
+        
+        /* Mobile */
+        @media(max-width:768px){.container{padding:0 1.5rem;}.nav-links{display:none;}.btn{display:block;margin:10px auto;max-width:250px;}.hero{padding:120px 0 60px;}}
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo"> Muhamad Taufik</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contribution.html">Contribution</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to Muhamad Taufik website page</h1>
+            <p>Proud contributor to Kampung Wai's community development and recreational activities in Perlis</p>
+            <a href="about.html" class="btn">Learn More About Me</a>
+            <a href="contribution.html" class="btn">My Contributions</a>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="section">
+        <div class="container">
+            <!-- WORKING PHOTO -->
+           <img src="images/myprofile.jpg" 
+                alt="Muhamad Taufik with his teammates" 
+                class="profile-img"
+                style="width:300px;height:300px;border-radius:50%;border:6px solid #d97706;display:block;margin:0 auto 2rem;box-shadow:0 15px 30px rgba(0,0,0,0.2);">
+
+            
+            <div class="content-box">
+                <h2>Introduction</h2>
+                <p><strong>Name:</strong> Muhamad Taufik Bin Yakcoob</p>
+                <p><strong>Age:</strong> 38 Years Old</p>
+                <p><strong>Location:</strong> Simpang 4, Perlis, Malaysia</p>
+                <p><strong>Role:</strong> Club Chairman & Association Manager</p>
+                <p>Muhamad Taufik is a dedicated community leader in Kampung Wai, Perlis. He actively develops recreational activities, manages visitor welfare and safety, and contributes to local community development with strong leadership and passion.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Muhamad Taufik Bin Yakcoob | Proudly serving Perlis</p>
+        </div>
+    </footer>
+</body>
+</html>
